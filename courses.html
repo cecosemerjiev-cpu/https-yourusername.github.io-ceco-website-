@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="bg">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Курсове • Lingua Nova</title>
+    <meta
+      name="description"
+      content="Lingua Nova — дигитална и интерактивна езикова школа."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <nav class="nav">
+          <a class="brand" href="index.html">
+            <img src="assets/logo.png" alt="Lingua Nova лого" />
+            <div>
+              <div class="name">Lingua Nova</div>
+              <div class="tag">Дигитална и интерактивна езикова школа</div>
+            </div>
+          </a>
+
+          <button
+            class="burger"
+            data-burger
+            aria-label="Меню"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+
+          <div class="menu" data-menu>
+            <a class="" href="index.html">Начало</a>
+            <a class="" href="about.html">За школата</a>
+            <a class="active" href="courses.html">Курсове</a>
+          </div>
+
+          <div class="cta">
+            <a class="btn primary" href="courses.html#zapishi-se">Запиши се</a>
+            <a
+              class="btn"
+              href="mailto:info@linguanova.bg?subject=Запитване%20за%20курсове"
+              >Контакт</a
+            >
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="page-title">
+          <h2>Курсове</h2>
+          <p>
+            Избери език и ниво. Можем да направим и индивидуален план според
+            целите ти.
+          </p>
+        </div>
+
+        <div class="card" style="overflow: auto">
+          <table class="table" aria-label="Таблица с курсове">
+            <thead>
+              <tr>
+                <th>Език</th>
+                <th>Нива</th>
+                <th>Формат</th>
+                <th>Продължителност</th>
+                <th>Подходящо за</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>English</td>
+                <td>A1–C1</td>
+                <td>Онлайн група / индивидуално</td>
+                <td>8–12 седмици</td>
+                <td>Работа, училище, сертификати</td>
+              </tr>
+              <tr>
+                <td>Español</td>
+                <td>A1–B2</td>
+                <td>Онлайн група</td>
+                <td>8–10 седмици</td>
+                <td>Пътувания, общуване</td>
+              </tr>
+              <tr>
+                <td>Français</td>
+                <td>A1–B2</td>
+                <td>Онлайн група / индивидуално</td>
+                <td>8–12 седмици</td>
+                <td>Ежедневие, работа</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="grid3" style="margin-top: 16px">
+          <div class="card">
+            <div class="icon">👥</div>
+            <h4>Групово обучение</h4>
+            <p>Малки групи, практика и мотивация. Идеално за постоянство.</p>
+          </div>
+          <div class="card">
+            <div class="icon">🎯</div>
+            <h4>Индивидуален план</h4>
+            <p>Персонализирани теми и темпо според целите ти.</p>
+          </div>
+          <div class="card">
+            <div class="icon">🧪</div>
+            <h4>Тест за ниво</h4>
+            <p>Кратък входящ тест + препоръка за стартово ниво.</p>
+          </div>
+        </div>
+
+        <div class="card" id="zapishi-se" style="margin-top: 16px">
+          <h4 class="form-title">Запиши се</h4>
+          <p class="small">
+            Попълни данните и ние ще ти върнем отговор (или просто ни пиши на
+            имейл).
+          </p>
+
+          <form
+            class="form-input"
+            action="mailto:info@linguanova.bg"
+            method="post"
+            enctype="text/plain"
+            style="display: grid; gap: 12px; margin-top: 12px"
+          >
+            <div
+              class="form-row"
+              style="
+                display: grid;
+                gap: 12px;
+                grid-template-columns: repeat(2, 1fr);
+              "
+            >
+              <input
+                name="Име"
+                placeholder="Име"
+                required
+                style="
+                  border-radius: 14px;
+                  border: 1px solid rgba(232, 238, 252, 0.16);
+                  background: rgba(255, 255, 255, 0.05);
+                  color: var(--text);
+                "
+              />
+              <input
+                name="Имейл"
+                placeholder="Имейл"
+                type="email"
+                required
+                style="
+                  border-radius: 14px;
+                  border: 1px solid rgba(232, 238, 252, 0.16);
+                  background: rgba(255, 255, 255, 0.05);
+                  color: var(--text);
+                "
+              />
+            </div>
+
+            <div
+              class="form-row"
+              style="
+                display: grid;
+                gap: 12px;
+                grid-template-columns: repeat(2, 1fr);
+              "
+            >
+              <select
+                name="Език"
+                style="
+                  border-radius: 14px;
+                  border: 1px solid rgba(232, 238, 252, 0.16);
+                  background: rgba(255, 255, 255, 0.05);
+                  color: var(--text);
+                "
+              >
+                <option>English</option>
+                <option>Español</option>
+                <option>Français</option>
+              </select>
+              <select
+                name="Ниво"
+                style="
+                  border-radius: 14px;
+                  border: 1px solid rgba(232, 238, 252, 0.16);
+                  background: rgba(255, 255, 255, 0.05);
+                  color: var(--text);
+                "
+              >
+                <option>A1</option>
+                <option>A2</option>
+                <option>B1</option>
+                <option>B2</option>
+                <option>C1</option>
+              </select>
+            </div>
+
+            <textarea
+              name="Съобщение"
+              rows="4"
+              placeholder="Кога ти е удобно и каква е целта ти?"
+              style="
+                border-radius: 14px;
+                border: 1px solid rgba(232, 238, 252, 0.16);
+                background: rgba(255, 255, 255, 0.05);
+                color: var(--text);
+              "
+            ></textarea>
+
+            <div style="display: flex; gap: 12px; flex-wrap: wrap">
+              <button class="btn primary" type="submit" style="cursor: pointer">
+                Изпрати
+              </button>
+              <a
+                class="btn"
+                href="mailto:info@linguanova.bg?subject=Запитване%20за%20курсове"
+                >Пиши ни директно</a
+              >
+            </div>
+          </form>
+
+          <div class="note">
+            Забележка: „mailto“ формите зависят от имейл клиента. Ако искаш
+            истинска форма, кажи ми — ще добавя backend вариант (напр.
+            Formspree/Netlify).
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <b style="color: rgba(232, 238, 252, 0.9)">Lingua Nova</b> — „Учиш
+            лесно, говориш свободно!“
+          </div>
+          <div>
+            <a href="index.html">Начало</a> ·
+            <a href="about.html">За школата</a> ·
+            <a href="courses.html">Курсове</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/app.js"></script>
+  </body>
+</html>
